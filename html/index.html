@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fingerprint Dusting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="hidden">
+        <div class="panel">
+            <div class="panel-header">
+                <div>
+                    <p class="eyebrow">Evidence recovery</p>
+                    <h1>Dust for fingerprint</h1>
+                </div>
+                <button id="closeBtn" class="ghost" type="button">×</button>
+            </div>
+
+            <div class="meta">
+                <span id="plateText">Plate: UNKNOWN</span>
+                <span id="sideText">Side: UNKNOWN</span>
+                <span id="progressText">Reveal: 0%</span>
+            </div>
+
+            <div class="canvas-wrap" id="canvasWrap">
+                <canvas id="fingerprintCanvas" width="520" height="520"></canvas>
+                <canvas id="powderCanvas" width="520" height="520"></canvas>
+                <div class="scanner"></div>
+            </div>
+
+            <div class="help">
+                <p>Hold left click and brush away the powder until the print is clear enough to match.</p>
+            </div>
+
+            <div class="actions">
+                <button id="completeBtn" class="primary" type="button" disabled>Match fingerprint</button>
+                <button id="cancelBtn" class="secondary" type="button">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
